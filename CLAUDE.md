@@ -9,8 +9,9 @@ TODO(topic): *the hard question in one line* (Ticketmaster: "many people, few it
 moment - how do you never sell the same ticket twice?").
 
 The design follows TODO(topic): *source, e.g. the Hello Interview "Design X" breakdown + link*.
-Our own summary of that design lives in [`docs/design/`](docs/design/) and is the **source of
-truth** for what we build. If code and design disagree, fix one of them in the same change and
+The original (e.g. a PDF export) is kept locally in `source/`, which is
+git-ignored: **never commit it or copy it**. Our own summary of that design lives in
+[`docs/design/`](docs/design/) and is the **source of truth** for what we build. If code and design disagree, fix one of them in the same change and
 say which.
 
 ## How the design is approached (the framework)

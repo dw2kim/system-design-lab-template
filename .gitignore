@@ -7,3 +7,7 @@ target/
 .terraform/
 *.tfstate
 *.tfstate.*
+
+# The source design (e.g. a Hello Interview PDF) is someone else's content: keep it local only.
+source/*
+!source/README.md
