@@ -29,6 +29,7 @@ Each step: one idea, short notes in `docs/steps/`, and three "what to understand
 | --- | --- |
 | The framework (requirements, entities, API, high-level design, deep dives) | [`docs/design/`](docs/design/) (empty skeletons) |
 | Working rules for Claude and humans | [`CLAUDE.md`](CLAUDE.md) |
+| Code review rules for Codex | [`AGENTS.md`](AGENTS.md) |
 | Step and decision templates | [`docs/steps/_template.md`](docs/steps/_template.md), [`docs/decisions/_template.md`](docs/decisions/_template.md) |
 | A tiny Spring Boot app (`GET /status`), Postgres + Redis, Flyway, Testcontainers | `src/`, `compose.yaml` |
 | k6 smoke test | [`load/smoke.js`](load/smoke.js) |
