@@ -31,7 +31,7 @@ New system design lab from the template. Topic: <topic, e.g. "Design WhatsApp">.
 Source design: source/<topic>.pdf (attached / in the repo folder). Original link: <URL>.
 
 Follow CLAUDE.md. Do only kickoff + step 1 (paper, no code):
-1. Replace every TODO(topic) in CLAUDE.md, README.md and docs/ for this topic.
+1. Replace every TODO(topic) in CLAUDE.md, AGENTS.md, README.md and docs/ for this topic.
 2. Write docs/design/01-05 from the source using the map in KICKOFF.md section 3, in our
    own words (a summary, never a copy), plain ASCII. Never commit the source file.
 3. Name the invariant: the one hard property this system must never break.
