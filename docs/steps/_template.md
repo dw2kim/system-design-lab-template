@@ -10,7 +10,8 @@
 ## How to run it
 
 Say for every command: which terminal (Terminal 1 = app, Terminal 2 = everything else),
-which folder and branch, and what you should see. One command per code block.
+which folder and branch, and what you should see. One command per code block, except a
+command that reaches the app on the host from Docker (k6): give both variants in one block.
 
 ### 0. Once, before you start
 
@@ -33,6 +34,15 @@ which folder and branch, and what you should see. One command per code block.
 ```
 
 You should see `...`.
+
+2. <load test: run the line for your machine>
+
+```bash
+# Mac
+docker run --rm -i -e BASE_URL=http://host.docker.internal:8080 grafana/k6 run - < load/<script>.js
+# Linux / Raspberry Pi
+docker run --rm -i --network host grafana/k6 run - < load/<script>.js
+```
 
 ### When you are done
 

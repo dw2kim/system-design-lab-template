@@ -42,7 +42,10 @@ source of truth; anything in Redis is an optimization or short-lived state, neve
 - Daewon runs things himself; give the exact commands. In step notes, "How to run it" says
   for every command which terminal (Terminal 1 = app, Terminal 2 = the rest), which folder
   and branch, and what output to expect. Run the steps yourself first so the expected
-  output is real. One command per code block.
+  output is real. One command per code block. Exception: when a command must reach the app
+  on the host (e.g. k6 in Docker), put both variants in the same block, Mac first, each
+  under a comment: `# Mac` (`-e BASE_URL=http://host.docker.internal:8080`) and
+  `# Linux / Raspberry Pi` (`--network host`). Daewon sometimes runs steps on a Pi 5.
 - End every step with three bullets: "What to understand".
 - Step questions are **multiple choice** (A-D, one correct answer), never free-text. Each one
   has a folded `<details>` "Answer" that names the correct letter and says why the others are
@@ -117,7 +120,7 @@ docker compose up -d          # Postgres 17 :5432 (lab/lab/lab), Redis 7 :6379
 docker compose down -v        # stop and wipe the database
 docker build -t lab .         # the image Render and AWS run
 docker run --rm -i -e BASE_URL=http://host.docker.internal:8080 grafana/k6 run - < load/smoke.js   # Mac
-docker run --rm -i --network host grafana/k6 run - < load/smoke.js                                   # Linux
+docker run --rm -i --network host grafana/k6 run - < load/smoke.js                                   # Linux / Raspberry Pi
 terraform -chdir=infra/aws apply   # AWS (docs/deploy-aws.md); terraform -chdir=infra/aws destroy to stop the bill
 ```
 
