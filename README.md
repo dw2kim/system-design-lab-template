@@ -21,6 +21,8 @@ TODO(topic): fill in at step 1. The usual arc:
 | 4 | Fix it two or three ways, compare the numbers | Run each fix, read the table | To do |
 | 5+ | Deep dives, one per non-functional requirement | | To do |
 
+What each step involves, 1-3 lines each: [`docs/steps/_overview.md`](docs/steps/_overview.md).
+
 Each step: one idea, short notes in `docs/steps/`, and three "what to understand" bullets.
 
 ## What is already here
