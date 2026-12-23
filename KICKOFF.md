@@ -38,7 +38,9 @@ Follow CLAUDE.md. Do only kickoff + step 1 (paper, no code):
 4. Propose the step plan (paper, naive, break it, fix 2-3 ways, deep dives) in
    docs/design/00-approach.md and the README step table.
 5. Write docs/steps/step-01-the-problem.md with 3 multiple-choice questions.
-6. Rename "lab" to the topic in render.yaml, infra/aws/variables.tf and compose.yaml only
+6. Right after that, fill in docs/steps/_overview.md: the total number of steps and every
+   planned step for this topic, 1 line each if it fits, 3 lines at most, with real context.
+7. Rename "lab" to the topic in render.yaml, infra/aws/variables.tf and compose.yaml only
    if I ask; the default names work as they are.
 Open a PR on branch step-01-the-problem. Do not start step 2.
 ```
