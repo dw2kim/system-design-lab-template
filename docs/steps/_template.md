@@ -1,5 +1,6 @@
 # Step NN: <title>
 
+**In the source:** Step N is a <stage, e.g. deep dive>. In the PDF it's <section>: "<exact heading>".
 **Design link:** `docs/design/0X-....md` section ...
 **Idea in one sentence:** ...
 
