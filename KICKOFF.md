@@ -37,7 +37,8 @@ Follow CLAUDE.md. Do only kickoff + step 1 (paper, no code):
 3. Name the invariant: the one hard property this system must never break.
 4. Propose the step plan (paper, naive, break it, fix 2-3 ways, deep dives) in
    docs/design/00-approach.md and the README step table.
-5. Write docs/steps/step-01-the-problem.md with 3 multiple-choice questions.
+5. Write docs/steps/step-01-the-problem.md with 3 multiple-choice questions. Start it with
+   the "In the source" line (exact PDF heading) and say the same line in chat.
 6. Right after that, fill in docs/steps/_overview.md: the total number of steps and every
    planned step for this topic, 1 line each if it fits, 3 lines at most, with real context.
 7. Rename "lab" to the topic in render.yaml, infra/aws/variables.tf and compose.yaml only
