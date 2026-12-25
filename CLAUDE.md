@@ -85,8 +85,10 @@ In scope (above the line): TODO(topic).
 Out of scope unless a step says otherwise: TODO(topic), plus real payments, GDPR, backups,
 multi-region.
 
-Deploy (not a step): Render free plans (`render.yaml`, `docs/deploy.md`) or AWS with Terraform
-(`infra/aws/`, `docs/deploy-aws.md`). Same image and env vars (`DB_HOST`, `DB_PORT`,
+Deploy (not a step): Render free plans (`render.yaml`, `docs/deploy.md`), AWS with Terraform
+(`infra/aws/`, `docs/deploy-aws.md`), or a Raspberry Pi behind a Cloudflare Tunnel for an
+always-on demo (`deploy/pi/`, `docs/deploy-pi.md`; read "Before going public" first, and never
+commit the Pi's address or the tunnel token). Same image and env vars (`DB_HOST`, `DB_PORT`,
 `DB_NAME`, `DB_USER`, `DB_PASSWORD`, `REDIS_URL`, `PORT`) with laptop defaults. CI runs tests,
 the image build and `terraform validate` on every PR; keep it green. Never commit Terraform
 state; do commit `.terraform.lock.hcl`. Never run load tests against the cloud.
