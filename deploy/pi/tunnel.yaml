@@ -1,0 +1,27 @@
+# The way in from the internet, once per Pi, shared by all labs. Guide: docs/deploy-pi.md
+# Lives on the Pi in ~/labs/tunnel, next to a .env file with TUNNEL_TOKEN (never commit it).
+#
+# It connects out to Cloudflare, so the router needs no open port. Which hostname goes to
+# which lab is set in the Cloudflare dashboard.
+name: tunnel
+
+services:
+  cloudflared:
+    image: cloudflare/cloudflared:2026.12.2
+    command: ["tunnel", "--no-autoupdate", "run"]
+    environment:
+      TUNNEL_TOKEN: ${TUNNEL_TOKEN:?put TUNNEL_TOKEN in .env}
+    restart: unless-stopped
+    networks: [tunnel]               # reaches the apps, not their Postgres or Redis
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    logging:
+      driver: json-file
+      options: { max-size: 10m, max-file: "3" }
+    cpus: 0.5
+    mem_limit: 128m
+
+networks:
+  tunnel:
+    name: tunnel

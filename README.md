@@ -36,7 +36,7 @@ Each step: one idea, short notes in `docs/steps/`, and three "what to understand
 | A tiny Spring Boot app (`GET /status`), Postgres + Redis, Flyway, Testcontainers | `src/`, `compose.yaml` |
 | k6 smoke test | [`load/smoke.js`](load/smoke.js) |
 | Dockerfile, CI (tests + image + Terraform) | `Dockerfile`, `.github/workflows/ci.yml` |
-| Deploy: Render (free) and AWS (Terraform) | [`docs/deploy.md`](docs/deploy.md), [`docs/deploy-aws.md`](docs/deploy-aws.md) |
+| Deploy: Render (free), AWS (Terraform) or a Raspberry Pi (always on) | [`docs/deploy.md`](docs/deploy.md), [`docs/deploy-aws.md`](docs/deploy-aws.md), [`docs/deploy-pi.md`](docs/deploy-pi.md) |
 
 ## Run the empty app
 

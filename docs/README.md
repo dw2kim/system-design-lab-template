@@ -7,6 +7,7 @@
 | [`decisions/`](decisions/) | Short ADRs for choices between real alternatives: [0001 follow the framework](decisions/0001-follow-the-framework.md), [0002 Java + Spring Boot](decisions/0002-java-spring-boot.md). |
 | [`deploy.md`](deploy.md) | Render, free plans: app + Postgres + Redis. |
 | [`deploy-aws.md`](deploy-aws.md) | AWS with Terraform: ECS Fargate, RDS, ElastiCache, load balancer. |
+| [`deploy-pi.md`](deploy-pi.md) | A Raspberry Pi at home behind a Cloudflare Tunnel, page on Vercel: always on. |
 
 ## Design, in reading order
 
